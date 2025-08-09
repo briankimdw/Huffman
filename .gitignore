@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Build outputs
+out/
+bin/
+target/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+
+# IDEs/editors
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
+
+
